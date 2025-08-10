@@ -1,4 +1,3 @@
-import { Link } from 'react-router';
 import BlogCards from 'src/components/dashboard/BlogCards';
 import DailyActivity from 'src/components/dashboard/DailyActivity';
 import NewCustomers from 'src/components/dashboard/NewCustomers';
