@@ -31,7 +31,7 @@ const Dashboard = () => {
       <div className="col-span-12">
         <BlogCards />
       </div>
-      <div className="flex justify-center align-middle gap-2 flex-wrap col-span-12 text-center">
+      {/* <div className="flex justify-center align-middle gap-2 flex-wrap col-span-12 text-center">
         <p className="text-base">
           Design and Developed by{' '}
           <Link
@@ -52,7 +52,7 @@ const Dashboard = () => {
             ThemeWagon
           </Link>
         </p>
-      </div>
+      </div> */}
     </div>
   );
 };
